@@ -5,6 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Venkataraman Swamynathan — Telecom Quality Leader | VoLTE · IMS · Diameter</title>
 <meta name="description" content="Venkataraman Swamynathan — Telecom Quality Leader with 12+ years across VoLTE, IMS, SIP and Diameter for Tier-1 carriers. AGMP, IIM Ahmedabad." />
+<meta property="og:type" content="profile" />
+<meta property="og:url" content="https://venkat-site.github.io/resume/" />
+<meta property="og:title" content="Venkataraman Swamynathan — Telecom Quality Leader" />
+<meta property="og:description" content="12+ years in Telecom QA &amp; Systems Engineering (VoLTE · IMS · SIP · Diameter) for T-Mobile and AT&amp;T. IIM Ahmedabad AGMP. Open to Senior/Lead QA roles." />
+<meta property="og:image" content="https://venkat-site.github.io/resume/images/og-card.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Venkataraman Swamynathan — Telecom Quality Leader" />
+<meta name="twitter:description" content="12+ years in Telecom QA (VoLTE · IMS · SIP · Diameter). IIM Ahmedabad AGMP. Open to Senior/Lead QA roles." />
+<meta name="twitter:image" content="https://venkat-site.github.io/resume/images/og-card.jpg" />
+<link rel="artifact-thumbnail" href="images/og-card.jpg" />
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
 <style>
   :root {
@@ -208,6 +220,38 @@
     .edu-feature, .capstone-card { grid-template-columns: 1fr; }
     .edu-body, .capstone-body { padding: 1.4rem; }
   }
+  .open-banner { display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px; margin-bottom: 1.4rem; border: 1px solid rgba(74,222,128,0.35); background: rgba(74,222,128,0.08); border-radius: 999px; font-size: 13px; color: var(--text-muted); line-height: 1.4; }
+  .open-banner b { color: #4ade80; font-weight: 600; }
+  .open-dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: #4ade80; box-shadow: 0 0 0 0 rgba(74,222,128,0.6); animation: pulse 2s infinite; }
+  @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(74,222,128,0.55); } 70% { box-shadow: 0 0 0 8px rgba(74,222,128,0); } 100% { box-shadow: 0 0 0 0 rgba(74,222,128,0); } }
+  @media (prefers-reduced-motion: reduce) { .open-dot { animation: none; } }
+  .hero-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 2rem; }
+  .cta-btn { font-family: 'DM Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; padding: 11px 18px; border-radius: 6px; border: 1px solid var(--accent); background: var(--accent); color: var(--bg); text-decoration: none; transition: 0.2s; }
+  .cta-btn:hover { background: var(--detail-blue); border-color: var(--detail-blue); color: var(--bg); }
+  .cta-outline { background: transparent; color: var(--accent); }
+  .cta-mail { font-size: 13px; color: var(--text-dim); margin-left: 4px; }
+  .stat-strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg-card); overflow: hidden; }
+  .stat { padding: 18px 20px; border-right: 1px solid var(--border); }
+  .stat:last-child { border-right: 0; }
+  .stat b { display: block; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 2.2rem; line-height: 1; color: var(--accent); margin-bottom: 6px; }
+  .stat span { display: block; font-size: 12.5px; color: var(--text-muted); line-height: 1.4; }
+  .quote-intro { font-size: 13px; color: var(--text-dim); margin-bottom: 1rem; }
+  .quote-grid { display: grid; gap: 16px; }
+  .quote-card { margin: 0; padding: 1.6rem 1.8rem; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); transition: 0.3s; }
+  .quote-card:hover { border-color: var(--border-accent); }
+  .quote-card blockquote { margin: 0 0 1.1rem; font-family: 'DM Serif Display', serif; font-size: 1.15rem; line-height: 1.55; color: var(--text); }
+  .quote-card figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px; }
+  .quote-card figcaption b { display: block; color: var(--detail-blue); font-weight: 500; }
+  .quote-card figcaption span { font-size: 12.5px; color: var(--text-muted); }
+  .quote-more { font-family: 'DM Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--accent); background: none; border: 1px solid var(--border); border-radius: 6px; padding: 7px 12px; cursor: pointer; transition: 0.2s; }
+  .quote-more:hover { border-color: var(--accent); }
+  @media (max-width: 760px) {
+    .stat-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .stat:nth-child(2) { border-right: 0; }
+    .stat:nth-child(-n+2) { border-bottom: 1px solid var(--border); }
+    .open-banner { border-radius: 12px; }
+    .cta-mail { flex-basis: 100%; margin-left: 0; }
+  }
   .download-btn { font-family: 'DM Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--bg); background: var(--accent); padding: 8px 14px; border-radius: 6px; text-decoration: none; white-space: nowrap; transition: 0.2s; }
   .download-btn:hover { background: var(--detail-blue); }
   .more-info summary::-webkit-details-marker { display: none; }
@@ -244,6 +288,10 @@
 
 <section id="hero">
   <div class="container">
+    <div class="open-banner">
+      <span class="open-dot" aria-hidden="true"></span>
+      <span><b>Open to opportunities</b> · Senior / Lead QA &amp; Telecom QA Manager roles · Immediate joiner · Open to relocation</span>
+    </div>
     <div class="hero-eyebrow">Telecom Quality Leader | VoLTE · IMS · Diameter | AGMP, IIM Ahmedabad</div>
     <h1>Venkataraman<br><em>Swamynathan</em></h1>
     <p class="hero-sub">
@@ -251,6 +299,21 @@
       <br><br>
       Having completed the Accelerated General Management Programme (AGMP) at IIM Ahmedabad, I pair my technical foundation with strategic management thinking to turn operational challenges into strategic advantages.
     </p>
+
+    <div class="hero-cta">
+      <a class="cta-btn" href="mailto:vswamyna@gmail.com?subject=Opportunity%20for%20Venkataraman">Email me</a>
+      <a class="cta-btn cta-outline" href="Venkataraman_S_Resume.pdf" download>Download resume</a>
+      <a class="cta-btn cta-outline" href="https://linkedin.com/in/venkataraman-swamynathan-3074582a/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <span class="cta-mail">vswamyna@gmail.com · +91 98407 11664</span>
+    </div>
+
+    <!-- 2. Key numbers -->
+    <div class="stat-strip">
+      <div class="stat"><b>12+</b><span>years in telecom QA &amp; systems engineering</span></div>
+      <div class="stat"><b>50+</b><span>devices &amp; modems certified on AT&amp;T VoLTE</span></div>
+      <div class="stat"><b>25+</b><span>global OEM vendors worked with</span></div>
+      <div class="stat"><b>Tier-1</b><span>US carriers: T-Mobile &amp; AT&amp;T</span></div>
+    </div>
 
     <div class="expertise-list">
       <div class="expertise-item">
@@ -562,19 +625,29 @@
       <div class="section-line"></div>
     </div>
     
-    <div class="rec-list">
-      <div class="rec-link" onclick="openModal('Reco 1.png')">
-        <div>Leadership & Technical Excellence Recommendation</div>
-        <span>View Detail +</span>
-      </div>
-      <div class="rec-link" onclick="openModal('Reco 2.png')">
-        <div>Strategic Systems QA Recommendation</div>
-        <span>View Detail +</span>
-      </div>
-      <div class="rec-link" onclick="openModal('Reco 3.png')">
-        <div>Team Collaboration & Project Delivery Recommendation</div>
-        <span>View Detail +</span>
-      </div>
+    <p class="quote-intro">Excerpts from LinkedIn recommendations, quoted word for word.</p>
+    <div class="quote-grid">
+      <figure class="quote-card">
+        <blockquote>“No matter the challenge, whether a critical release, a last-minute issue, or an unexpected obstacle, Venkat handled everything with composure and professionalism. … Beyond his technical contributions, Venkataraman is a natural mentor.”</blockquote>
+        <figcaption>
+          <div><b>Jeslin Abi</b><span>Senior Software Engineer – R&amp;D · worked on the same team</span></div>
+          <button type="button" class="quote-more" onclick="openModal('Reco 1.png', 'LinkedIn recommendation from Jeslin Abi')">Full recommendation (Apr 2026) +</button>
+        </figcaption>
+      </figure>
+      <figure class="quote-card">
+        <blockquote>“He has a comprehensive understanding of network architecture at various levels, such as engineering, implementation, systems performance, and end-to-end service. … I highly recommend Venkataraman for any challenging engineering, architecture, and troubleshooting assignment in wireless networks.”</blockquote>
+        <figcaption>
+          <div><b>Arun Chatterjee</b><span>Retired Telecom Engineer · senior &amp; mentor, AT&amp;T Mobility</span></div>
+          <button type="button" class="quote-more" onclick="openModal('Reco 3.png', 'LinkedIn recommendation from Arun Chatterjee')">Full recommendation (Jun 2014) +</button>
+        </figcaption>
+      </figure>
+      <figure class="quote-card">
+        <blockquote>“Venkat is a highly professional, personable and knowledgeable person. … He is a skillful and talented engineer who was a key player during his time on the project.”</blockquote>
+        <figcaption>
+          <div><b>Ninad Raut</b><span>5G/LTE Design, Planning &amp; Optimization Engineer · LTE roll-out projects</span></div>
+          <button type="button" class="quote-more" onclick="openModal('Reco 2.png', 'LinkedIn recommendation from Ninad Raut')">Full recommendation (Jun 2014) +</button>
+        </figcaption>
+      </figure>
     </div>
   </div>
 </section>
