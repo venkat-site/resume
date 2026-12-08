@@ -92,12 +92,14 @@
   h1 em { font-style: italic; color: var(--accent); }
   .hero-sub { font-size: 1rem; color: var(--text-muted); max-width: 750px; margin-bottom: 2rem; font-weight: 300; }
 
-  .expertise-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin-top: 2rem; }
-  .expertise-item { display: flex; gap: 16px; padding: 24px; background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; transition: 0.3s; }
-  .expertise-item:hover { border-color: var(--accent); transform: translateY(-4px); background: var(--bg-card2); }
-  .expertise-icon { color: var(--detail-blue); font-size: 12px; font-weight: 600; font-family: 'DM Mono', monospace; }
-  .expertise-content b { display: block; color: var(--text); font-size: 16px; margin-bottom: 6px; }
-  .expertise-content p { font-size: 14px; color: var(--text-muted); line-height: 1.5; margin: 0; }
+  .highlights-label { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.1em; margin: 2.5rem 0 0.9rem; }
+  .expertise-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .expertise-item { display: flex; flex-direction: column; gap: 14px; padding: 22px 22px 24px; background: var(--bg-card); border: 1px solid var(--border); border-top: 2px solid rgba(242,184,75,0.55); border-radius: 12px; transition: 0.3s; }
+  .expertise-item:hover { border-color: var(--border-accent); border-top-color: var(--detail-blue); transform: translateY(-3px); background: var(--bg-card2); }
+  .expertise-icon { color: var(--detail-blue); font-size: 11px; font-weight: 500; font-family: 'DM Mono', monospace; text-transform: uppercase; letter-spacing: 0.08em; }
+  .expertise-content b { display: block; color: var(--text); font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 1.3rem; line-height: 1.25; margin-bottom: 10px; }
+  .expertise-content p { font-size: 14px; color: var(--text-muted); line-height: 1.55; margin: 0; }
+  @media (max-width: 860px) { .expertise-list { grid-template-columns: 1fr; } }
 
   .timeline { position: relative; padding-left: 28px; border-left: 1px solid var(--border); }
   .timeline-item { position: relative; margin-bottom: 3.5rem; }
@@ -347,26 +349,27 @@
       <div class="stat"><b>Tier-1</b><span>US carriers: T-Mobile &amp; AT&amp;T</span></div>
     </div>
 
+    <div class="highlights-label">Career highlights</div>
     <div class="expertise-list">
       <div class="expertise-item">
-        <div class="expertise-icon">01</div>
+        <div class="expertise-icon">01 · AT&amp;T</div>
         <div class="expertise-content">
-          <b>Certified 50+ devices for AT&amp;T VoLTE</b>
-          <p>Certified 50+ devices and modems from 25+ OEMs on AT&amp;T’s VoLTE network, extended the test plan to Carrier Aggregation and RRC/IRAT, and raised test execution speed by 25%.</p>
+          <b>Brought 50+ devices onto AT&amp;T VoLTE</b>
+          <p>Certified phones and modems from 25+ OEMs, and made certification runs 25% faster.</p>
         </div>
       </div>
       <div class="expertise-item">
-        <div class="expertise-icon">02</div>
+        <div class="expertise-icon">02 · Telaverge</div>
         <div class="expertise-content">
-          <b>Led Diameter testing at Telaverge</b>
-          <p>Led validation of a carrier-grade Diameter stack for Tier-1 operators: Seagull traffic simulation, Regal automation on Linux, CI/CD regression, performance benchmarking and zero-downtime firmware upgrades.</p>
+          <b>Owned quality for a carrier-grade Diameter stack</b>
+          <p>Led the test strategy and automation that let Tier-1 operators upgrade with zero downtime.</p>
         </div>
       </div>
       <div class="expertise-item">
-        <div class="expertise-icon">03</div>
+        <div class="expertise-icon">03 · T-Mobile</div>
         <div class="expertise-content">
-          <b>Led T-Mobile DIGITS testing for 3 years</b>
-          <p>Led end-to-end QA for T-Mobile’s DIGITS 2.0 on web and desktop from Chennai (2020–2023), including E911 compliance, WRG integration and an automation suite built on real user journeys.</p>
+          <b>Led QA for T-Mobile DIGITS for 3 years</b>
+          <p>Kept web and desktop calling reliable, including 911 emergency calls, leading from Chennai.</p>
         </div>
       </div>
     </div>
